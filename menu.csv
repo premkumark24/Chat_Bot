@@ -1,0 +1,12 @@
+menu_id,restaurant_id,item_name,category,price,veg
+1,1,Butter Chicken,Curry,220,False
+2,1,Paneer Tikka,Curry,180,True
+3,1,Garlic Naan,Bread,40,True
+4,2,Margherita Pizza,Pizza,450,True
+5,2,Pepperoni Pizza,Pizza,550,False
+6,3,Salmon Roll,Sushi,300,False
+7,3,Avocado Roll,Sushi,280,True
+8,4,Classic Burger,Burger,199,False
+9,4,Fries,Side,80,True
+10,5,Quinoa Salad,Salad,350,True
+11,5,Green Smoothie,Beverage,150,True

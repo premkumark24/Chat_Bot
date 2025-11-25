@@ -1,0 +1,6 @@
+restaurant_id,name,city,cuisine,rating,avg_cost_for_two,delivery_time_mins
+1,SpiceHub,Chennai,Indian,4.3,400,30
+2,PizzaPalace,Chennai,Italian,4.5,700,25
+3,SushiWave,Chennai,Japanese,4.2,1200,40
+4,BurgerNest,Chennai,Fast Food,4.0,300,20
+5,GreenBowl,Chennai,Healthy,4.6,600,35
